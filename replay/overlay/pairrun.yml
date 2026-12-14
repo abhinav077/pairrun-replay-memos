@@ -7,13 +7,9 @@
 version: 1
 
 app:
-  # The web app is built into server/frontend/dist and embedded in the binary.
-  # A fixed version string: otherwise memos derives one from the commit, which differs per side.
-  build: >-
-    cd web && npx --yes pnpm@11.0.1 install --frozen-lockfile && npx --yes pnpm@11.0.1 release && cd .. &&
-    CGO_ENABLED=0 go build -buildvcs=false -trimpath
-    -ldflags "-X github.com/usememos/memos/internal/version.Version=26.12.0"
-    -o build/memos ./cmd/memos
+  # The web app is built into server/frontend/dist and embedded in the binary;
+  # perf/build.sh picks pnpm per commit and pins the version string.
+  build: sh perf/build.sh
   # Each side keeps its SQLite data in its own checkout (.pairrun-data, empty at start).
   # The port goes to .pairrun-port for the seed, which doesn't get $PORT.
   # Rate limiting off: the seed writes 800 times in a few seconds.

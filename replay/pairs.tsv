@@ -1,105 +1,105 @@
-pr2874	2874	772bbc740e80d43639fc9f67217a63da5b43e844	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	New Crowdin updates
-pr2896	2896	82bdf81284ea39add7932092ad3fd90c21f16ad9	772bbc740e80d43639fc9f67217a63da5b43e844	fix: remove relative day text from page property dates
-pr2895	2895	1d5eefe543a9069057f2a7da0ea109902c2f3ac5	82bdf81284ea39add7932092ad3fd90c21f16ad9	refactor(import): convert notion columns in place
-pr2894	2894	c9ef1380d08a667e91eaa2e002fb8e1ecb336808	1d5eefe543a9069057f2a7da0ea109902c2f3ac5	feat(preview): custom HTML blocks
-pr2893	2893	76f2644a95ba6377de9c2243bd273dcf9b3154a2	c9ef1380d08a667e91eaa2e002fb8e1ecb336808	feat(ee): page properties
-pr2890	2890	59e96c1b96ac351d890ec224f25cc880121a160c	76f2644a95ba6377de9c2243bd273dcf9b3154a2	fix: use settings switch rows in sso forms
-pr2883	2883	7cea80a2ffd58f6b9fbde9be1ddd0fb5f513a8ad	59e96c1b96ac351d890ec224f25cc880121a160c	feat: add copy button to base formula cells
-pr2889	2889	a730ed3ebe71f23c156f30bfe1cf361cdb94146d	7cea80a2ffd58f6b9fbde9be1ddd0fb5f513a8ad	feat: page tree sort preference
-pr2887	2887	0ff9f92bf23f3036370d1566c630bc4afdadd5b2	a730ed3ebe71f23c156f30bfe1cf361cdb94146d	fix: improve notion imports
-pr2888	2888	89e7a4526e1be08e2d05c1c1ef26d348ce7ed8eb	0ff9f92bf23f3036370d1566c630bc4afdadd5b2	feat(perf): temporary caches
-pr2884	2884	97ec23b5dd1e69d6fa020434751dbfab8ed33e30	89e7a4526e1be08e2d05c1c1ef26d348ce7ed8eb	feat: add editor block actions and touch drag handles
-pr2886	2886	7f11aa52a1ff1c5a9ad4d6f5d1acd57db7e69a33	97ec23b5dd1e69d6fa020434751dbfab8ed33e30	fix: apply full page width to template editor
-pr2885	2885	ea9e4b49918596c21ab1e181c5c2ff13cd993a24	7f11aa52a1ff1c5a9ad4d6f5d1acd57db7e69a33	feat(ee): box and dropbox integrations
-pr2882	2882	98a6083272a014edda95e216164d202c71d340e7	ea9e4b49918596c21ab1e181c5c2ff13cd993a24	fix: keep anchor in view while images above it load
-pr2879	2879	65f6bb45440b3457769b861d431547ec40f4cddf	98a6083272a014edda95e216164d202c71d340e7	fix: editor bug fixes
-pr2878	2878	89a2f6bc6c46917fb39bcb26e8eeb8021eb9e4ce	65f6bb45440b3457769b861d431547ec40f4cddf	feat: enable Microsoft 365 integration on Cloud
-pr2876	2876	7b2b84ae9ad57a1834ed88320af114c369d8ea2d	89a2f6bc6c46917fb39bcb26e8eeb8021eb9e4ce	chore: package updates
-pr2871	2871	9974682ab98b9bf1f7eb4f7f62fc475e07738c4a	7b2b84ae9ad57a1834ed88320af114c369d8ea2d	feat: UI refresh
-pr2859	2859	ff2876fc5b82080f045d854b89946e93879298f0	b1008701d2902a4189f411e274a337f600aee8fe	feat: restyle toggle blocks
-pr2857	2857	e950b8f0585e0e25e03576e8fe373a6b609d65be	ff2876fc5b82080f045d854b89946e93879298f0	chore(deps): package updates
-pr2847	2847	14044816aedff2f80c059f41c1d11521dac16bac	e950b8f0585e0e25e03576e8fe373a6b609d65be	v0.98.1
-pr2850	2850	fd7d19c4930cbce7e02d2a7599d3f84ee2201647	14044816aedff2f80c059f41c1d11521dac16bac	New Crowdin updates
-pr2856	2856	a21d709a76b289c39bbb4ac00a3676d230192925	fd7d19c4930cbce7e02d2a7599d3f84ee2201647	fix: audit comment page
-pr2855	2855	d9de5940fdb882987ceb7072f9cf290e8fafb34c	a21d709a76b289c39bbb4ac00a3676d230192925	feat: replace the page edit mode toggle with a menu
-pr2854	2854	5a89584e4961fdc50d11db1aa84511d3ade4114d	d9de5940fdb882987ceb7072f9cf290e8fafb34c	feat: show pending invite count on members tab
-pr2853	2853	1dc35ed84526326873843ed6fa5305eaa2a98564	5a89584e4961fdc50d11db1aa84511d3ade4114d	fix: toolbar trigger border
-pr2852	2852	d195d1847613671ebe26f468e7f8fd7eb061dadf	1dc35ed84526326873843ed6fa5305eaa2a98564	fix: fixed toolbar states
-pr2851	2851	27426c2d66abf9272ad17482ec8897e46d59b37f	d195d1847613671ebe26f468e7f8fd7eb061dadf	feat: audit failed logins
-pr2849	2849	4aee9f2fde882988cf5e35bff1d16d937e757790	27426c2d66abf9272ad17482ec8897e46d59b37f	fix: close mobile aside on outside tap
-pr2848	2848	28dafef2d1527d1f5361a40b705b93953364bf4f	4aee9f2fde882988cf5e35bff1d16d937e757790	fix: date picker footer
-pr2846	2846	51106b212a1523ffcdbcb46a13b5cae9e998c174	28dafef2d1527d1f5361a40b705b93953364bf4f	New Crowdin updates
-pr2845	2845	664eced31425459ea2a6c1c1e9b768650fbf543b	51106b212a1523ffcdbcb46a13b5cae9e998c174	fix(base): drop the save hint from the row modal footer
-pr2830	2830	d254f9af5f62d7914a8d183178e681aaee13e7bd	664eced31425459ea2a6c1c1e9b768650fbf543b	New Crowdin updates
-pr2844	2844	4a49822e38bc8dbb91b6cc0fc15478eacc6f7485	d254f9af5f62d7914a8d183178e681aaee13e7bd	feat: editor bubble menu refresh
-pr2843	2843	7b184fbf0d0d91b494ee4d8aca94b6569d32b450	4a49822e38bc8dbb91b6cc0fc15478eacc6f7485	feat: open ask ai submenu on hover
-pr2842	2842	857eca05fb60a8fdb5f5629d30a2b3413104a8dc	7b184fbf0d0d91b494ee4d8aca94b6569d32b450	fix: title focus caret
-pr2841	2841	41c48b50c52d2a4690551c96efb75c1f8db92a85	857eca05fb60a8fdb5f5629d30a2b3413104a8dc	feat(editor): add a color bar to the text color button
-pr2840	2840	6f01895198b480037295d867220b2ad167bd0920	41c48b50c52d2a4690551c96efb75c1f8db92a85	fix: base property defaults
-pr2839	2839	107bc87ad75b34b9541c741c334a0cbd3070700e	6f01895198b480037295d867220b2ad167bd0920	fix(subpages): list root pages on the space home
-pr2838	2838	31417988586243715e5fea670710cca239591bd2	107bc87ad75b34b9541c741c334a0cbd3070700e	feat: base done buttons
-pr2837	2837	1d0722e0e7ac52c8c17c434b7f8f69458c2c1c23	31417988586243715e5fea670710cca239591bd2	fix: rank exact slash command matches first
-pr2833	2833	b5c318e044488078b43cdd27f6f4c578703bd7f0	1d0722e0e7ac52c8c17c434b7f8f69458c2c1c23	feat(ee): access overview
-pr2834	2834	62e5a4abaa2aef126372494e474a67f98f13172d	b5c318e044488078b43cdd27f6f4c578703bd7f0	core: package updates
-pr2832	2832	fef5ae063762eea5ea327465aea5992cebffc7e4	62e5a4abaa2aef126372494e474a67f98f13172d	refactor(import): rework margin-left matching
-pr2831	2831	7390ce20f876cc7cf77ead3ce165bd2249947c43	fef5ae063762eea5ea327465aea5992cebffc7e4	chore: package updates
-pr2811	2811	8f2e501866ad9267072416631fe4569ff0473d04	7390ce20f876cc7cf77ead3ce165bd2249947c43	New Crowdin updates
-pr2829	2829	1383350c6b224f86ef8a08f823ace0ddfc115a2d	8f2e501866ad9267072416631fe4569ff0473d04	feat: starter
-pr2826	2826	012902f0d3774600d5899886d92a5862317c53f7	1383350c6b224f86ef8a08f823ace0ddfc115a2d	feat: AI schema awareness
-pr2825	2825	c84edebee4ef3792e1fa9c840bacdea19abb92b3	012902f0d3774600d5899886d92a5862317c53f7	feat: timeline dependencies
-pr2828	2828	fbec3c35fbe2705a9c9dcc563f945240404dd043	c84edebee4ef3792e1fa9c840bacdea19abb92b3	fix: diagrams enhancement
-pr2827	2827	c0b95265782d24ece1aa692118e49f9c85e49f30	fbec3c35fbe2705a9c9dcc563f945240404dd043	fix(license): expiry wording
-pr2818	2818	1a119ed9fdf54357b3f39bb7b8cab6cba92a5c87	c0b95265782d24ece1aa692118e49f9c85e49f30	fix(base): refresh relation filter chips after a rename
-pr2824	2824	76d7148a2af4fb9fd94ed0a4f658245b25caa7d5	1a119ed9fdf54357b3f39bb7b8cab6cba92a5c87	fix(sso): show the expired-license message on the SSO error page
-pr2823	2823	e883232d7123777b672255fb1e0fb42990b83ad1	76d7148a2af4fb9fd94ed0a4f658245b25caa7d5	fix(announcements): load in-app banners without the announcements
-pr2822	2822	1d546ab6e4cfe302f00f458adbb1afd2b4304a60	e883232d7123777b672255fb1e0fb42990b83ad1	feat: license expiry banner
-pr2817	2817	abff8121bed9c86a2ac432187d63c8d1fe41c2b4	1d546ab6e4cfe302f00f458adbb1afd2b4304a60	fix: subpages sort settings
-pr2815	2815	5e279c3bb478694fcc73860e34a00924a3ade6f3	abff8121bed9c86a2ac432187d63c8d1fe41c2b4	feat: space trash
-pr2816	2816	5b37be43359a649adf321c14f09e9f4d0b937c62	5e279c3bb478694fcc73860e34a00924a3ade6f3	fix(base): timeline edition
-pr2814	2814	24a7aaa6a4885facb376e60ed37c74dbb779fffa	5b37be43359a649adf321c14f09e9f4d0b937c62	fix: open parent page after moving a page to trash
-pr2813	2813	ad3305cdcd225d94c6911163f8c062cdb55b7d4e	24a7aaa6a4885facb376e60ed37c74dbb779fffa	feat(ee): timeline view
-pr2812	2812	b8df9d0824d8980bc42c0a881172d9e61f15cd88	ad3305cdcd225d94c6911163f8c062cdb55b7d4e	perf(base-formula): add fast paths for UTC dates, date text and integers
-pr2797	2797	54fffbfa8fa0381356c71e11d335f8092ff3ed5b	b8df9d0824d8980bc42c0a881172d9e61f15cd88	New Crowdin updates
-pr2809	2809	1a12d4f6da5e4fdb3fcca0b66126e8b5ad9f387d	54fffbfa8fa0381356c71e11d335f8092ff3ed5b	feat(link-preview): improve preview accuracy
-pr2808	2808	0d7d36700bbbfe0e5211962b2d6fe676b09d1f0a	1a12d4f6da5e4fdb3fcca0b66126e8b5ad9f387d	feat: option to disable link previews
-pr2807	2807	3973a03da73449cd409de50b0e4be81643b4513c	0d7d36700bbbfe0e5211962b2d6fe676b09d1f0a	feat: base relations
-pr2802	2802	67cb73a17c898eab9032ceb77e630108596ee033	3973a03da73449cd409de50b0e4be81643b4513c	feat(editor): soften text color and use system font smoothing
-pr2804	2804	7650309c06e0227916e86f7fbd124ca754bf6d0e	67cb73a17c898eab9032ceb77e630108596ee033	fix: enforcement
-pr2803	2803	bb428ee3d1a8afc1f8aaf7cad352cee32f7717e4	7650309c06e0227916e86f7fbd124ca754bf6d0e	fix(link-preview): use a plain DocmostBot user agent
-pr2794	2794	cb9972d842fb1a3788bafc18848242b4d511a04d	bb428ee3d1a8afc1f8aaf7cad352cee32f7717e4	feat: link previews
-pr2800	2800	c9701975b357c7239e1700dd65e42a689765eb95	cb9972d842fb1a3788bafc18848242b4d511a04d	fix: table column resize
-pr2799	2799	ef6dca06e1023d32e7d9e3fb49ea343ad73ce5e0	c9701975b357c7239e1700dd65e42a689765eb95	fix: keep the loading shell while redirecting to login
-pr2798	2798	601a57ae3d49050597643f6f3abbf34579dbb80d	ef6dca06e1023d32e7d9e3fb49ea343ad73ce5e0	feat: order joined workspaces by recent use
-pr2796	2796	ba501b502cec8cb1292dffd2441112c4f95b0aef	601a57ae3d49050597643f6f3abbf34579dbb80d	fix: bound search limit and offset
-pr2788	2788	d4ac7daf44753276a55504dd47f9ecb61d7f0012	ba501b502cec8cb1292dffd2441112c4f95b0aef	feat: verified only search filter
-pr2793	2793	1f5e550518fcffa996ebc91939bc8639e171da2b	d4ac7daf44753276a55504dd47f9ecb61d7f0012	fix: add a grace period for refresh token reuse
-pr2791	2791	c956adaa3272a9fe5899d185a16331ec9bcd65f6	1f5e550518fcffa996ebc91939bc8639e171da2b	fix: show template edit and delete to members who can manage them
-pr2785	2785	494806348576d76b117d13f21e60fd3751cb9896	c956adaa3272a9fe5899d185a16331ec9bcd65f6	fix: scope public docs colors to the docs shell
-pr2781	2781	53ac58b41f50d4dc5fd5270c5a38d280bc08e935	494806348576d76b117d13f21e60fd3751cb9896	New Crowdin updates
-pr2780	2780	74f85df2bf3fa167d1098b9c9728a44ff37f751f	53ac58b41f50d4dc5fd5270c5a38d280bc08e935	feat: recently updated pages block
-pr2778	2778	f964a746630c529de06d07941754e7db70b82fea	74f85df2bf3fa167d1098b9c9728a44ff37f751f	refactor: rename the label report node
-pr2779	2779	16cc8a515c0d53c62b1d7ea9098a23f6fce8ee03	f964a746630c529de06d07941754e7db70b82fea	feat: label report filter picker
-pr2777	2777	58adbb4c849cc6ee00d0f82fbbcf90ce23f65ca5	16cc8a515c0d53c62b1d7ea9098a23f6fce8ee03	feat: support comment images, linked images and richer HTML imports
-pr2775	2775	2b567f9fb859e1a550a223e1ba0fe43cfed27648	58adbb4c849cc6ee00d0f82fbbcf90ce23f65ca5	feat: pages by label block
-pr2776	2776	b1cf00ded2dbfe804a0b44a100313799d46758e7	2b567f9fb859e1a550a223e1ba0fe43cfed27648	feat: add heading and refresh controls to the Subpages block
-pr2767	2767	3e66eb0dd658b101dfb1ce6c2f91e02aeb19d561	b1cf00ded2dbfe804a0b44a100313799d46758e7	fix(editor): fit embeds to page columns and history previews
-pr2770	2770	396ad818ce77aac1c10f771eb5db3035b8044f22	3e66eb0dd658b101dfb1ce6c2f91e02aeb19d561	fix(editor): keep node menus closed while the page title has focus
-pr2769	2769	f11001df363b7b0804ab003ae2fc3b24a1f4032d	396ad818ce77aac1c10f771eb5db3035b8044f22	fix(editor): open video pages from embed controls
-pr2774	2774	5052a042037614ba793aca2a7c2e1e1ec7eaf5f3	f11001df363b7b0804ab003ae2fc3b24a1f4032d	fix(editor): make table sizing responsive
-pr2773	2773	ce4905bcff7351c3a24feaf463511db0f91499d8	5052a042037614ba793aca2a7c2e1e1ec7eaf5f3	fix: reset scroll when opening another page
-pr2771	2771	01c50060b6a131ced249eaf2a03e07e40557c9b9	ce4905bcff7351c3a24feaf463511db0f91499d8	fix(editor): fit single-cell image tables to their columns
-pr2766	2766	ebc93b8985f480f4bdec56c7328733d830ffe09d	01c50060b6a131ced249eaf2a03e07e40557c9b9	fix: keep workspace edit mode labels visible
-pr2765	2765	ac6ef60473403cbd519045cbd6046e2e8145e6f6	ebc93b8985f480f4bdec56c7328733d830ffe09d	chore(client): pre-bundle papaparse in the dev server
-pr2761	2761	f57b37bb9f7baaf5c97dcd792f0de996e26ea1af	ac6ef60473403cbd519045cbd6046e2e8145e6f6	v0.98.0
-pr2748	2748	6d5c44195ccd44473048a7b87d213c6b862965db	f57b37bb9f7baaf5c97dcd792f0de996e26ea1af	New Crowdin updates
-pr2757	2757	7cb0f6ab2f3c139b772d14b16dcf0e1178393a58	6d5c44195ccd44473048a7b87d213c6b862965db	chore: update pnpm
-pr2760	2760	ef6f7066eaf67caa3b1d154b4620bfe573bbdbb3	7cb0f6ab2f3c139b772d14b16dcf0e1178393a58	fix: hide trashed favorites and show the trash banner on bases
-pr2758	2758	1febf645a464359abc0fe4134e9b49f46553277b	ef6f7066eaf67caa3b1d154b4620bfe573bbdbb3	perf(client): prefetch pages and lists on hover
-pr2759	2759	033e69799ad5ea32205985cd7d7f14e27fc9397c	1febf645a464359abc0fe4134e9b49f46553277b	perf(editor): check the page lock alongside the page request
-pr2756	2756	0556f5043449d4c5a8c0c63b160dc6004478ba2d	033e69799ad5ea32205985cd7d7f14e27fc9397c	feat(editor): smooth page navigation and preserve local drafts
-pr2754	2754	fc348c6ac43d4177c7c0bb3ebc1c65de7b7353ad	0556f5043449d4c5a8c0c63b160dc6004478ba2d	fix: collab persistence, heading link tooltip and last editor on recent pages
-aa1	-	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	A/A: the newest merged commit against itself
-aa2	-	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	A/A: the newest merged commit against itself
-aa3	-	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	A/A: the newest merged commit against itself
-aa4	-	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	A/A: the newest merged commit against itself
-aa5	-	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	f8aadb9f7525dbd0df42d53bea105e7bda81d61e	A/A: the newest merged commit against itself
+pr6756	6756	8db3f39bbba0af118a9282c3e14bbf6740f55fb7	390e815dc6ea0ecb0eb592aa28775fc61056e100	fix(fileserver): bound thumbnail decodes from the full image header
+pr6751	6751	a6ce95d799abe31a0ea3e6a6ad50f5b6c748337b	8db3f39bbba0af118a9282c3e14bbf6740f55fb7	fix(web): show one error toast per distinct report
+pr6753	6753	d0c68bac2753413b15c422918dc536ba9c54160b	a6ce95d799abe31a0ea3e6a6ad50f5b6c748337b	fix(api): return HTTP 413 for oversized memo content
+pr6745	6745	e7e9cb2c490aafcffd678aac76a960dcdd56e0f0	d0c68bac2753413b15c422918dc536ba9c54160b	fix(web): paint every memo block in Safari share images
+pr6755	6755	ccd4d6a2f0921eae0158442339b2020a484ed6fe	e7e9cb2c490aafcffd678aac76a960dcdd56e0f0	feat(i18n): add Belarusian language support
+pr6747	6747	5779c8012f456577ad267e777c4e0b842a6038da	bff6d303394d8fd2578a17cb0489879b45fb7f15	fix(attachment): store a re-encoded image under the media type it is encoded as
+pr6741	6741	b6d571671806f26c5fb0c58f1df1748d13deadb3	f134abebe042e77ddc713ba22cf68531eb235785	fix(fileserver): decode percent-encoded usernames in user file routes
+pr6743	6743	fa1e9fe10759256d9d784314d1b9d0d5858421d1	b6d571671806f26c5fb0c58f1df1748d13deadb3	fix(web): treat entity-escaped whitespace as empty editor content
+pr6690	6690	4f2cf482e073c5638489f3108b69173e574464e7	400303c2d67c678fcc2e65661ce771c9c35c63ed	fix(web): show the Space title in the memo visibility popover
+pr6740	6740	19bb728dd3137384b2ac5c5e977bffb89bbff14c	4f2cf482e073c5638489f3108b69173e574464e7	fix(memoexport): spot reserved device names after Win32 strips trailing spaces and dots
+pr6685	6685	078258001899b672b46499c14fcf47e4f353f2a2	1d17b3338883b0c4755ee1e2dad069b6956cd1ac	feat(spaces): let space admins manage shared memos
+pr6714	6714	53e2d08ebc666f410223346c7ebdc05793b52eac	078258001899b672b46499c14fcf47e4f353f2a2	fix(idp): identify Memos in OAuth2 token and user info requests
+pr6715	6715	8e965b04c8466f01ed46b3f40a6e63ef055e6289	53e2d08ebc666f410223346c7ebdc05793b52eac	fix(idp): resolve nested claims in OAuth2 field mapping
+pr6739	6739	306df052ce2b259737faece9ea7e047ab047ba66	8e965b04c8466f01ed46b3f40a6e63ef055e6289	fix(ratelimit): keep exact decay boundaries in the sliding window estimate
+pr6723	6723	8efd17399acbfa67272236e34699a01c908e0d3b	3247d278d08668a7335b97a24b170001cbb00063	fix(attachment): find the motion group siblings of an admin delete
+pr6733	6733	f0026203b1c6ded33277112e44bf0dc8030c2dc3	8efd17399acbfa67272236e34699a01c908e0d3b	fix(filter): keep memos without a space or parent in negated matches
+pr6717	6717	87c487a772eaf74eb4bba2fac4b212540c49bb68	f0026203b1c6ded33277112e44bf0dc8030c2dc3	fix(web): allow AI tag suggestions when editing existing memos
+pr6730	6730	a8689b759acd4518bc74044b66a682223a49d539	87c487a772eaf74eb4bba2fac4b212540c49bb68	fix(web): stop a saved edit leaving an empty draft behind
+pr6725	6725	16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6	a8689b759acd4518bc74044b66a682223a49d539	fix(ai): give local providers time to load a model before timing out
+pr6704	6704	a05e7cc30210d53e2f3ad483ab74736ddc601ee8	16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6	fix(linkmeta): decode the page with its declared charset
+pr6695	6695	509e8e0445b28f80eeb8f241802740adf9c8f2d4	d7c8b6703e101a4eb9a7cc1091adebf7024a26de	feat: find memos by meaning with AI search
+pr6691	6691	d36901dd9a5f0d4d39436d2ef4dbb29f5e62577d	980c6d8d4206660ec3044b64f06faecd50fe0c8e	feat(web): play the welcome guide's scenes one step at a time
+pr6686	6686	f38a7e8a0690fe4400854ff98548e6d073e83b68	d36901dd9a5f0d4d39436d2ef4dbb29f5e62577d	fix: retain fallback images after oversized metadata URLs
+pr6684	6684	692507de0c33441f9179d9ae594163e95910e868	96e7f87cbd278a80e0512ca548806d95d55d79a8	chore(i18n): translate remaining English strings in id locale
+pr6677	6677	fd2f906784f52d19cd57e6b0acc682150d539386	692507de0c33441f9179d9ae594163e95910e868	docs: clarify email header folding limit
+pr6676	6676	35f88737839919db0d5cf67de455902da6ecb23d	fd2f906784f52d19cd57e6b0acc682150d539386	fix(web): translate the user dialog title and Quick Find search as whole phrases
+pr6682	6682	b807aefc53f1ee25c8f155d2a90401524aece4f1	35f88737839919db0d5cf67de455902da6ecb23d	fix(settings): allow clicking Send test email to surface missing account email error
+pr6675	6675	691c2d1470ccf8c45ae52a1272739b3f9200b0a7	b807aefc53f1ee25c8f155d2a90401524aece4f1	fix(settings): ignore the IME composition Enter in the tag rule field
+pr6679	6679	8530a49c7306609165085b7b45d32254b37742e2	691c2d1470ccf8c45ae52a1272739b3f9200b0a7	feat(web): add offline mode with a reading copy and a capture queue
+pr6674	6674	ec1de34fd8c13bcaa68fa66d7494bf7b7f540a23	8530a49c7306609165085b7b45d32254b37742e2	fix(web): localize the language picker search phrase
+pr6673	6673	09a874553a767d0b627c430b896809cf4cf8c3e6	ec1de34fd8c13bcaa68fa66d7494bf7b7f540a23	fix(ai): complete a provider endpoint that has no API path
+pr6670	6670	2a47970c6d576372e7b8a25f9cb046c50f328cca	d400b9bf54ce7cab9fed5a928d519daedefdcb46	feat(i18n): add Bengali language support
+pr6669	6669	78a8dc8f810eb104a0855f8a8b23f15a6914f6ee	08e22da2ebbf6c2dd4d9e8666dc5fc5973bcea8d	fix(attachment): keep an attachment's place in its memo when it is edited
+pr6666	6666	eebd1b038bbcc846e592dbc96cf4613f019914d9	78a8dc8f810eb104a0855f8a8b23f15a6914f6ee	fix(memopayload): collect memo IDs in one query so none is skipped
+pr6667	6667	bf6cdfcf063817a3d5f1da2204e566bb25b9cbee	eebd1b038bbcc846e592dbc96cf4613f019914d9	fix(markdown): code span line endings become spaces in plain text
+pr6660	6660	ecabc47b7779d90d24ab7bb4286dd2bf47c7f04c	bf6cdfcf063817a3d5f1da2204e566bb25b9cbee	fix(web): wrap memo timestamp tooltip within its max width
+pr6655	6655	40be3fc8e80133625cc8f2b2977743fc5bbd276b	051ece474152e12cf54a28c0b2af8eca07816421	chore(deps): bump frontend and Go dependencies
+pr6644	6644	f053e98e023b3a22efc6bb3de4cd91b5d6340a21	fe9c7267416f8db5d121b67085c80d97ef19346f	fix(markdown): decode escapes and entities in snippets and heading titles
+pr6654	6654	d8f8d6109ddb1692011f50117bd91c814c20e0e0	f053e98e023b3a22efc6bb3de4cd91b5d6340a21	perf(markdown): skip emoji lookups for bytes that cannot start an emoji
+pr6651	6651	02ad5ee9a9f5dfb8dcfcf002fe8243a6a49b6100	d8f8d6109ddb1692011f50117bd91c814c20e0e0	fix(sso): pluralize the scope count per locale and fix its mistranslations
+pr6649	6649	9f657ee58d3ef4bb0df7ca6aa37e8bf9b29574ec	02ad5ee9a9f5dfb8dcfcf002fe8243a6a49b6100	chore(i18n): translate remaining English strings in zh-Hans locale
+pr6650	6650	63971da132eeab0a2c5975e092d95c066a28dbe3	9f657ee58d3ef4bb0df7ca6aa37e8bf9b29574ec	chore(i18n): translate remaining English strings in ru locale
+pr6635	6635	4a93351713d65c632e6e6ef697fc73fbe315948e	fe700aa90f4bcff5540b47d53dbd55a97dcee17e	chore(i18n): translate the remaining English strings in Hebrew
+pr6648	6648	1656ef0d66afbf33af87c1fe0470d3960beaf46a	4a93351713d65c632e6e6ef697fc73fbe315948e	chore(i18n): translate usage limits strings to Japanese
+pr6625	6625	066a12d0be46a2e877529d9500ba594966a9c671	7a436ca26f0967fa48d8cb0a440fa96981d57cc4	feat(web): one timeline per Space, places menu and account footer
+pr6616	6616	0ec3bec6e1349373149ac02be3560b96412d1e7e	b9eb6fc3747c1e670b08a778d8ca2edd40c78b28	chore(i18n): translate the remaining English strings in Korean
+pr6615	6615	449ed9db174b83e020d58a7d4bcb85a3dc5e3592	0ec3bec6e1349373149ac02be3560b96412d1e7e	fix(calendar): show every memo of a day in the month grid
+pr6613	6613	22fd5909679535fc246ec46e77d603b82cef9369	449ed9db174b83e020d58a7d4bcb85a3dc5e3592	fix(import): validate replaced memo image refs and keep preexisting attachments
+pr6612	6612	48596525bee8e186356f0925447c0f287b84d14e	22fd5909679535fc246ec46e77d603b82cef9369	Copy photo coordinates when Clipboard API is unavailable
+pr6608	6608	93686f87179734f7f3ea21d63bf0d9c0b4534386	48596525bee8e186356f0925447c0f287b84d14e	fix(server): return InvalidArgument for audio the Gemini provider cannot take
+pr6607	6607	cb0007e2b3e23ea9de457bec03214c20b14db7d9	93686f87179734f7f3ea21d63bf0d9c0b4534386	fix(server): keep concurrent same-name local uploads from overwriting each other
+pr6611	6611	1ef51894abd925fd2a26780267421f764948ee0c	7207face1a8aa3e52d7aa765b3ba9b430afef6e5	feat(web): open memo actions on right-click
+pr6595	6595	7e4cbb755a25513a50b3e87f5b4a63457a7aac1f	939f1721effaf3902b9c865ae0f7a339525f7f8f	perf(markdown): stop rescanning text for emoji and links
+pr6593	6593	9d7b629812457ad1a0daf0f2f613013819ce90de	7e4cbb755a25513a50b3e87f5b4a63457a7aac1f	fix(cache): report the removed value from Clear
+pr6591	6591	c10ef183620d0b5e3936c7a19d0846ada8a2cfde	9d7b629812457ad1a0daf0f2f613013819ce90de	fix(web): count memos for wildcard tag rules in settings
+pr6590	6590	40185270f0328565b974fd8986e1a01c3fd00fbd	c10ef183620d0b5e3936c7a19d0846ada8a2cfde	Add space between label and value in InfoChip
+pr6583	6583	5e4bfcd008c06942569a1a56fb49f02ed8698562	43a3feca7a70dedc88d398538063c04a26789c6c	fix(web): escape search text in the link memo filter
+pr6576	6576	4beaad6e42578ccd6945e5b229de4b9e99dff638	6251f8ae8ebd76cbf07288d51e79e3eb8a1a301e	fix(web): copy share link when Clipboard API is unavailable
+pr6574	6574	7afb4f368134a5e6f927398436b2dda7e8d01d43	14a45a8e0e377a1d619ad655219ab7ba975c424c	fix(server): redirect external attachments to their reference URL
+pr6572	6572	bdc41c2362b6e77eba49602018c081154243a50a	7afb4f368134a5e6f927398436b2dda7e8d01d43	fix(mysql): improve MariaDB compatibility and test coverage
+pr6571	6571	ec132044edea7213da74496cbca38c13bcd539b8	bdc41c2362b6e77eba49602018c081154243a50a	Drop the IS_VISIBLE clause when creating idx_attachment_memo_id_type
+pr6557	6557	938ceae84223a0a7be77720359f2dabdacf97bb8	cab90f204f25bd8bc0fe000702955a573d1e6639	feat: add toggle to use full timeline width
+pr6561	6561	7434aa953746322e222bc6b936339656b88679b1	ae744d4586b17d3c1c13d33c9ff8cc0daac8cf17	Update tr.json
+pr6566	6566	6efb045d4fcf17d73121c236728e34294c6e032b	7434aa953746322e222bc6b936339656b88679b1	fix(web): reset user dialogs when reopened
+pr6567	6567	b9ce6eda50bbc3e671f769544c8c23a9edee229e	8e98ba92a5a8f9aa8524fabb758e586f8d746f77	fix(editor): preserve inline code during URL paste
+pr6540	6540	432ec4ae6812751f98403129c7e2e2f44b3f6e10	b9ce6eda50bbc3e671f769544c8c23a9edee229e	fix(editor): allow custom URI links
+pr6565	6565	8599fe8829f341188e67fb0fd4ac9a69cbd64bdd	432ec4ae6812751f98403129c7e2e2f44b3f6e10	fix: upgrade Go and defer Space update refreshes
+pr6536	6536	3011bec691dd0df78078886eb252985ae0b9af01	8599fe8829f341188e67fb0fd4ac9a69cbd64bdd	perf(store): index attachments by memo
+pr6564	6564	1976b19772c38e36045375c26e3d97c442fe03bd	3011bec691dd0df78078886eb252985ae0b9af01	chore(deps): upgrade @usememos/editor to 26.11.4
+pr6558	6558	7fefb833a9eebce28f413a940a741d09a22e7777	1976b19772c38e36045375c26e3d97c442fe03bd	fix(deps): upgrade golang.org/x/net to v0.62.0 (quadratic HTML parse DoS via link previews)
+pr6554	6554	bb7114651ed58d567b358d266e53f7a5ebdee2ea	d0c6e2a7afc6de17220f9b439bb077a5aa12f83f	fix(cache): make every Close caller wait for cleanup
+pr6526	6526	abdeb8a57cc40ecc0b2527d55f604bbe36491dfb	66501e9f75ba612374471f115a840a8c177b7031	fix(web): keep the newer state when two changes to a memo overlap
+pr6541	6541	4ca1d385785878e875807013e873e42f50cdc1f3	abdeb8a57cc40ecc0b2527d55f604bbe36491dfb	chore(i18n): translate usage limits strings to Spanish
+pr6542	6542	5b5edc5d5ebbe276b7b9e1cd021907fb14b1a928	4ca1d385785878e875807013e873e42f50cdc1f3	chore(i18n): translate usage limits strings to French
+pr6543	6543	84bb7dcec6c40ba52742887b422d578429c826df	5b5edc5d5ebbe276b7b9e1cd021907fb14b1a928	chore(i18n): translate usage limits strings to German
+pr6544	6544	d4d65ab602a9bf58923d715a22130d5c08feef1d	84bb7dcec6c40ba52742887b422d578429c826df	chore(i18n): translate usage limits strings to Brazilian Portuguese
+pr6545	6545	038c1fef12cfb0d2847a916dafbbd44f4b31e7f7	d4d65ab602a9bf58923d715a22130d5c08feef1d	chore(i18n): translate usage limits strings to Hindi
+pr6534	6534	9a08a7334f1c4f609a666f3be75746b5adc0b950	e4f3fb2d2d114f6eaea6ec75a10b0a274f57a8a1	fix(markdown): keep a space at hard line breaks in snippets and count characters when stopping early
+pr6533	6533	88a20fefdb20962558aa8db04d5ba068aac201e8	9a08a7334f1c4f609a666f3be75746b5adc0b950	feat: add drawings with @usememos/canvas
+pr6523	6523	99a7e33e776d5ed79d244f46db9e4c8d8130659f	88a20fefdb20962558aa8db04d5ba068aac201e8	chore(i18n): translate usage limits strings to Turkish
+pr6528	6528	1a496231fe93986087d576699dea16e35652a1ea	99a7e33e776d5ed79d244f46db9e4c8d8130659f	feat(web): adopt @usememos/ui as the design system
+pr6522	6522	b40d8a7b573774c52b022c8d6537d6baf2129dc0	1a496231fe93986087d576699dea16e35652a1ea	chore(i18n): improve Czech translations
+pr6513	6513	3feb08737bfa831fdb6a4500bed8ec5e0cf257b6	0cdaeaa1fc2af8546c176ff8eb8033f107912b16	fix(store): keep the cache entry count exact and preserve fresh writes under concurrent expiry
+pr6516	6516	b9a48a70eb690912394c797183f589d301aa617c	422afea8811cae7c7baea37d72b0c1cda03bd366	fix(server): answer file-serving errors as JSON, not the media type
+pr6514	6514	3893e3daeefe51332e7394b6c4afd814ba5bd5b3	3f8f29748547e59dfbc461916bb3de7ece6fe45b	feat(export): serve memo exports as a streamed, admin-only file download
+pr6512	6512	f92bc9326207aa2328cc491a8ea66194b4df470e	c48897b5c137a9d919cb8587f4da68ba3216307e	feat: save Markdown mode to the account as an EDITOR user setting
+pr6496	6496	08acc22f3f44bfd63dba297e387d791e335f64f1	f92bc9326207aa2328cc491a8ea66194b4df470e	feat(ui): open attachments in another tab
+pr6508	6508	334c758bac75a67456320c67fdadd9bb472e0a43	08acc22f3f44bfd63dba297e387d791e335f64f1	feat(web): upgrade @usememos/editor to 26.10.29
+pr6506	6506	e216c28863cdbf31603349d75c904253666e0cc4	334c758bac75a67456320c67fdadd9bb472e0a43	fix(web): encode filenames in attachment URLs
+pr6507	6507	dcf08b5911a4faefc41664779713956b21980081	e216c28863cdbf31603349d75c904253666e0cc4	feat: declarative configuration with plan, apply, and API ownership
+pr6504	6504	bb09eb4f2807d7bd13b2ea897f15fe0ea0e2f2ea	e0b336ce0b67621b22f3b135e51df91150de5303	fix(api): return JSON media type for authorization errors
+pr6497	6497	c2bab22460b502dc9f78d25b15ee2565c2c2b34b	bb09eb4f2807d7bd13b2ea897f15fe0ea0e2f2ea	fix(server): keep well-known 404s out of the frontend cache policy
+pr6498	6498	3eeac84ea2777aa992746de684217b91365a16fb	0bfa31e89ec550c7cc6a1dea3888af2d0de107c2	feat(web): editor 26.10.26 with Markdown mode, checklist chip and plain tags in source mode
+pr6494	6494	901bf9f4cc89ed99a3a506e965000756b9590908	28719a925fb28432d7b253863138ab388ec4012a	fix(web): keep blurred memo content out of the detail sidebar
+pr6490	6490	9576bd53ac5922f3b8e680c03eb42be0d74252de	901bf9f4cc89ed99a3a506e965000756b9590908	feat(markdown): allow Bilibili player iframes
+pr6492	6492	008dded234ff5babc285f2f3166921813e0cafb9	9576bd53ac5922f3b8e680c03eb42be0d74252de	feat: filter memos by attachments and images
+pr6491	6491	334925a5f10c58e17b66dbc67fd4b27ed0d3fa8e	5cdb9ee399d81358bae937b79eaea11d34826886	fix(api): hide the instance admin from anonymous profile requests
+pr6279	6279	bf67323d1d6e1c35ec6b2859ed65c8c4ce58c8bd	f0ee2fd4484eeab70254582218eff9b7121cc3c4	fix(web): restore default focus behavior in dialogs
+pr6481	6481	1a51572406e1db3e97c24b2497013c8005e88317	3bea6df0300a64d1baf3dd57e735a1d496f5905d	refactor(web): one memo component, MemoEditor, with view and edit modes
+pr6479	6479	1511fd125df0d0fda00b2899b32c7b175c05fa2d	42ae2447670fdb010d3ea495fb27a315e0e938c3	chore(web): bump @usememos/editor to 26.10.14
+aa1	-	390e815dc6ea0ecb0eb592aa28775fc61056e100	390e815dc6ea0ecb0eb592aa28775fc61056e100	A/A: the newest merged commit against itself
+aa2	-	390e815dc6ea0ecb0eb592aa28775fc61056e100	390e815dc6ea0ecb0eb592aa28775fc61056e100	A/A: the newest merged commit against itself
+aa3	-	390e815dc6ea0ecb0eb592aa28775fc61056e100	390e815dc6ea0ecb0eb592aa28775fc61056e100	A/A: the newest merged commit against itself
+aa4	-	390e815dc6ea0ecb0eb592aa28775fc61056e100	390e815dc6ea0ecb0eb592aa28775fc61056e100	A/A: the newest merged commit against itself
+aa5	-	390e815dc6ea0ecb0eb592aa28775fc61056e100	390e815dc6ea0ecb0eb592aa28775fc61056e100	A/A: the newest merged commit against itself
