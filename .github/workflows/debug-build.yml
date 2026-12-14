@@ -1,0 +1,26 @@
+# Temporary: checks whether two builds of the same memos commit give the same assets.
+name: debug build
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: |
+          set -eux
+          git worktree add -q /tmp/a 390e815dc6ea0ecb0eb592aa28775fc61056e100
+          git worktree add -q /tmp/b 390e815dc6ea0ecb0eb592aa28775fc61056e100
+          for d in /tmp/a /tmp/b; do (cd $d/web && npx --yes pnpm@11.0.1 install --frozen-lockfile >/dev/null && npx --yes pnpm@11.0.1 release >/dev/null); done
+          ls /tmp/a/server/frontend/dist/assets | wc -l; ls /tmp/b/server/frontend/dist/assets | wc -l
+          diff <(ls /tmp/a/server/frontend/dist/assets) <(ls /tmp/b/server/frontend/dist/assets) || true
+          diff -r /tmp/a/server/frontend/dist /tmp/b/server/frontend/dist | head -20 || true
+          ls /tmp/a/server/frontend/dist
+          grep -rl "serviceWorker" /tmp/a/server/frontend/dist/*.html /tmp/a/server/frontend/dist/assets/index-*.js | head
