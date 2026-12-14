@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/abhinav077/pairrun/main/schema/pairrun.schema.json
+#
+# pairrun's settings: https://github.com/abhinav077/pairrun#readme
+#
+# Replay overlay for memos (Go server with the React app built into it, SQLite).
+#
+version: 1
+
+app:
+  # The web app is built into server/frontend/dist and embedded in the binary.
+  # A fixed version string: otherwise memos derives one from the commit, which differs per side.
+  build: >-
+    cd web && npx --yes pnpm@11.0.1 install --frozen-lockfile && npx --yes pnpm@11.0.1 release && cd .. &&
+    CGO_ENABLED=0 go build -buildvcs=false -trimpath
+    -ldflags "-X github.com/usememos/memos/internal/version.Version=26.12.0"
+    -o build/memos ./cmd/memos
+  # Each side keeps its SQLite data in its own checkout (.pairrun-data, empty at start).
+  # The port goes to .pairrun-port for the seed, which doesn't get $PORT.
+  # Rate limiting off: the seed writes 800 times in a few seconds.
+  start: >-
+    mkdir -p .pairrun-data && echo "$PORT" > .pairrun-port &&
+    MEMOS_RATE_LIMIT=false exec ./build/memos --port "$PORT" --data .pairrun-data
+  ready: /healthz  # polled until it answers 200
+  # 400 fixed memos through the side's own API (nothing random), so both sides match.
+  seed: node perf/seed.mjs
+
+flows:
+  - perf/home.spec.ts
+  - perf/filter.spec.ts
+  - perf/memo.spec.ts
+
+# Logs in once per side; every flow starts logged in.
+auth:
+  setup: perf/login.setup.ts
+
+# Warn-only to start. Measure the noise first (README: "Warn-only, then blocking").
+blocking: off
