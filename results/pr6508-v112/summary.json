@@ -1,0 +1,15 @@
+{
+  "id": "pr6508-v112",
+  "pr": "6508",
+  "base": "334c758bac75a67456320c67fdadd9bb472e0a43",
+  "merged": "08acc22f3f44bfd63dba297e387d791e335f64f1",
+  "b": "3e2cba1424e252cc9582e71172e5dffc0f67b305",
+  "p": "935c7a841e9169ac704c0c78396a8e6048f290e6",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "run": "49488084009",
+  "attempt": "2",
+  "finished": "2026-12-15T11:56:48Z"
+}

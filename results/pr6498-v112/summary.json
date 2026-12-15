@@ -1,0 +1,15 @@
+{
+  "id": "pr6498-v112",
+  "pr": "6498",
+  "base": "3eeac84ea2777aa992746de684217b91365a16fb",
+  "merged": "0bfa31e89ec550c7cc6a1dea3888af2d0de107c2",
+  "b": "341c85ce4124d588f78c8fcf42de79cabe44ccc2",
+  "p": "40f842d8b0ee33a275d96da4a8ce23f107951dd8",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6973P-C",
+  "run": "49488084009",
+  "attempt": "2",
+  "finished": "2026-12-15T12:09:59Z"
+}
