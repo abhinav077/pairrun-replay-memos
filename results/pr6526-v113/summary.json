@@ -1,0 +1,15 @@
+{
+  "id": "pr6526-v113",
+  "pr": "6526",
+  "base": "abdeb8a57cc40ecc0b2527d55f604bbe36491dfb",
+  "merged": "66501e9f75ba612374471f115a840a8c177b7031",
+  "b": "fe0458f6b2a0e483e1bec088211185248c32c6c0",
+  "p": "df080a1416ced025ba3bafd19d1304fc114089e8",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "run": "49584529049",
+  "attempt": "1",
+  "finished": "2026-12-15T16:59:14Z"
+}
