@@ -1,0 +1,15 @@
+{
+  "id": "pr6670-v112",
+  "pr": "6670",
+  "base": "2a47970c6d576372e7b8a25f9cb046c50f328cca",
+  "merged": "d400b9bf54ce7cab9fed5a928d519daedefdcb46",
+  "b": "5bebecfa1e061c713dab0474b7a783c55e074967",
+  "p": "acbf8dbe86ecefa1489f7fc6893b3195a3291ef6",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "49488084009",
+  "attempt": "1",
+  "finished": "2026-12-15T08:57:11Z"
+}

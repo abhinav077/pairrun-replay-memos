@@ -1,0 +1,15 @@
+{
+  "id": "pr6541-v112",
+  "pr": "6541",
+  "base": "4ca1d385785878e875807013e873e42f50cdc1f3",
+  "merged": "abdeb8a57cc40ecc0b2527d55f604bbe36491dfb",
+  "b": "edc41ecda4fd4e1cfd994839fb867d450dd722cf",
+  "p": "b414a30e026b0252231330204591720c874b482e",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "run": "49488084009",
+  "attempt": "1",
+  "finished": "2026-12-15T10:35:43Z"
+}

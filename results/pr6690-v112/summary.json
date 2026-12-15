@@ -1,0 +1,15 @@
+{
+  "id": "pr6690-v112",
+  "pr": "6690",
+  "base": "4f2cf482e073c5638489f3108b69173e574464e7",
+  "merged": "400303c2d67c678fcc2e65661ce771c9c35c63ed",
+  "b": "f7ed34dabc4f492e2c712f27b4255d0c765a8f1b",
+  "p": "fbf28131fc5895bf7390d01ddd042f7266452711",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "49488084009",
+  "attempt": "1",
+  "finished": "2026-12-15T07:53:47Z"
+}

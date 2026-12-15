@@ -1,0 +1,15 @@
+{
+  "id": "pr6561-v112",
+  "pr": "6561",
+  "base": "7434aa953746322e222bc6b936339656b88679b1",
+  "merged": "ae744d4586b17d3c1c13d33c9ff8cc0daac8cf17",
+  "b": "f4e5119bc94481f17e39f8c683c315f43c18baa3",
+  "p": "84ddd1df84c57aa3590435870c0c3067453fd64b",
+  "outcome": "inconclusive",
+  "exitCode": "2",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "run": "49488084009",
+  "attempt": "1",
+  "finished": "2026-12-15T10:09:56Z"
+}
