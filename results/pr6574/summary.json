@@ -1,0 +1,15 @@
+{
+  "id": "pr6574",
+  "pr": "6574",
+  "base": "7afb4f368134a5e6f927398436b2dda7e8d01d43",
+  "merged": "14a45a8e0e377a1d619ad655219ab7ba975c424c",
+  "b": "9845f6b7c36f0833d069d0e166ed1e6ba2b8039b",
+  "p": "339799aade743506280fffde001be003cd4aef7a",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "run": "49413688033",
+  "attempt": "1",
+  "finished": "2026-12-15T03:09:32Z"
+}

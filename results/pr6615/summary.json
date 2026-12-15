@@ -1,0 +1,15 @@
+{
+  "id": "pr6615",
+  "pr": "6615",
+  "base": "449ed9db174b83e020d58a7d4bcb85a3dc5e3592",
+  "merged": "0ec3bec6e1349373149ac02be3560b96412d1e7e",
+  "b": "c5071cf8fc52d55e9dbdb73fe2db5dff7c865de6",
+  "p": "d17597890f083ed0f24d151ab159ac10601660c5",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "run": "49413688033",
+  "attempt": "1",
+  "finished": "2026-12-15T02:20:29Z"
+}

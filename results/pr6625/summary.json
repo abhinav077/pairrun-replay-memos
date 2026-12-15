@@ -1,0 +1,15 @@
+{
+  "id": "pr6625",
+  "pr": "6625",
+  "base": "066a12d0be46a2e877529d9500ba594966a9c671",
+  "merged": "7a436ca26f0967fa48d8cb0a440fa96981d57cc4",
+  "b": "940bf964669aabfce20f3eb29c87a15b001804ee",
+  "p": "5209e935d00297f002c41fe04483c70e75432e04",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6973P-C",
+  "run": "49413688033",
+  "attempt": "1",
+  "finished": "2026-12-15T02:10:08Z"
+}

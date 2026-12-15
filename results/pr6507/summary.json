@@ -1,0 +1,15 @@
+{
+  "id": "pr6507",
+  "pr": "6507",
+  "base": "dcf08b5911a4faefc41664779713956b21980081",
+  "merged": "e216c28863cdbf31603349d75c904253666e0cc4",
+  "b": "3d7f9f72e32523c7dcc5248d28475d558d24ab7c",
+  "p": "46ac7bc8ccad5dae7e9fc4d389a244a67898ffb6",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "49413688033",
+  "attempt": "1",
+  "finished": "2026-12-15T05:15:02Z"
+}

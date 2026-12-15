@@ -8,8 +8,8 @@
   "outcome": "regression",
   "exitCode": "1",
   "mode": "full",
-  "cpu": "Intel(R) Xeon(R) 6975P-C",
-  "run": "49410657817",
+  "cpu": "Intel(R) Xeon(R) 6973P-C",
+  "run": "49413688033",
   "attempt": "1",
-  "finished": "2026-12-14T22:49:25Z"
+  "finished": "2026-12-15T05:51:12Z"
 }
